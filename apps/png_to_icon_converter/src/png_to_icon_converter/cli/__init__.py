@@ -1,0 +1,1 @@
+"""CLI commands for the png-to-icon converter."""

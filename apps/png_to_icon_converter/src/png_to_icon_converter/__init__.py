@@ -1,0 +1,1 @@
+"""PNG to icon converter CLI application."""
