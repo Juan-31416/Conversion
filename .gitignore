@@ -1,0 +1,251 @@
+# =============================================================================
+# MONOREPO PYTHON — CYBERSECURITY MICRO-SAAS
+# =============================================================================
+
+# =============================================================================
+# PYTHON
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# Distribución y packaging
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+*.whl
+*.tar.gz
+MANIFEST
+.eggs/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Instalación editable (PEP 660)
+*.dist-info/
+*.pth
+
+# =============================================================================
+# ENTORNOS VIRTUALES
+# =============================================================================
+.venv/
+venv/
+env/
+ENV/
+.env/
+.virtualenv/
+# Cada app puede tener su propio venv
+apps/*/.venv/
+packages/*/.venv/
+
+# =============================================================================
+# HERRAMIENTAS DE GESTIÓN DE DEPENDENCIAS
+# =============================================================================
+# uv
+.uv/
+uv.lock
+
+# pip-tools
+*.txt.bak
+requirements/*.txt.bak
+
+# Poetry
+poetry.lock
+
+# =============================================================================
+# TESTING Y COBERTURA
+# =============================================================================
+.pytest_cache/
+.cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+coverage.json
+*.cover
+*.py,cover
+nosetests.xml
+test-results/
+junit*.xml
+
+# =============================================================================
+# LINTING Y ANÁLISIS ESTÁTICO
+# =============================================================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
+.pyre/
+.pyright/
+
+# =============================================================================
+# OUTPUTS GENERADOS POR LA APLICACIÓN
+# =============================================================================
+# image_scrubber — outputs
+output/
+outputs/
+scrubbed/
+cleaned/
+
+# png_to_icon_converter — outputs generados
+*.ico
+*.icns
+# Excepción: fixtures de tests (archivos pequeños versionados)
+!**/tests/fixtures/*.ico
+!**/tests/fixtures/*.icns
+!**/tests/fixtures/*.png
+
+# Otros formatos de imagen generados
+*.bmp
+*.tiff
+*.webp
+
+# =============================================================================
+# SEGURIDAD — NUNCA VERSIONAR
+# =============================================================================
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+secrets/
+.secrets/
+*_secret*
+*_private*
+*credentials*
+*token*
+!**/tests/**/*token*
+
+# =============================================================================
+# IDEs Y EDITORES
+# =============================================================================
+# VSCode
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+
+# JetBrains (PyCharm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# =============================================================================
+# SISTEMA OPERATIVO
+# =============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+
+# =============================================================================
+# DOCKER E INFRAESTRUCTURA
+# =============================================================================
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+
+# Ansible
+*.retry
+
+# =============================================================================
+# CI/CD Y GITHUB ACTIONS
+# =============================================================================
+# Artefactos de CI
+.github/artifacts/
+
+# =============================================================================
+# DOCUMENTACIÓN
+# =============================================================================
+# MkDocs build
+site/
+docs/site/
+
+# Sphinx
+docs/_build/
+docs/build/
+
+# =============================================================================
+# LOGS Y TEMPORALES
+# =============================================================================
+*.log
+*.log.*
+logs/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+.cache/
+
+# =============================================================================
+# JUPYTER (por si se usa para exploración)
+# =============================================================================
+.ipynb_checkpoints/
+*.ipynb
+
+# =============================================================================
+# BASES DE DATOS LOCALES
+# =============================================================================
+*.sqlite
+*.sqlite3
+*.db
+
+# =============================================================================
+# PROFILING Y BENCHMARKS
+# =============================================================================
+*.prof
+*.lprof
+*.stats
